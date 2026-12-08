@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-wikilove-summary": "Manda WikiLove a n’altra utensa.",
+	"apihelp-wikilove-extended-description": "WikiLove el xe un mesajo pozitivo publicà inte ła pàjina de discusion de na utensa tramite na interfasa pràtega co modełi predefinìi o definìi in locałe. Sta asion ła zonta el wikitesto indicà a na data pàjina de discusion. Par scopi statìsteghi, vien rejistrà el tipo e altri dati.",
+	"apihelp-wikilove-param-title": "Nome conpleto de ła pàjina utensa o de discusion de l’utensa a cui inviar WikiLove.",
+	"apihelp-wikilove-param-text": "Wikitesto grezo da zontar inte ła sesion nova.",
+	"apihelp-wikilove-param-message": "Mesajo efetivo che l’utensa ła ga inserìo, par scopi de rejistrasion.",
+	"apihelp-wikilove-param-subject": "Intestasion de l’argomento de ła sesion nova.",
+	"apihelp-wikilove-param-type": "Tipo de WikiLove (par łe statìsteghe): el corisponde a un tipo sełesionà inte el menù e facołtativamente a un sototipo dopo (par ezénpio cofà in «{{int:wikilove-barnstar-original-title}}» o «{{int:wikilove-kittens-header}}»).",
+	"apihelp-wikilove-param-email": "Contegnùo del mesajo e-mail facołtativo da inviar a l’utensa. Se no se ghe połe inviar e-mail a l’utensa, vegnarà tornà un avizo. WikiLove el sarà invià comunque a ła pàjina de discusion de l’utensa.",
+	"apihelp-wikilove-param-tags": "Tag de canbiamento da aplicar a ła revizion.",
+	"apihelp-wikilove-example-1": "Invia WikiLove a «[[User:Dummy]]»",
+	"apiwarn-wikilove-ignoringunregistered": "I destinatari mìa rejestrà no i vien rejistrà",
+	"apiwarn-wikilove-notlogged": "L’asion no ła xe stà rejistrà"
+}
