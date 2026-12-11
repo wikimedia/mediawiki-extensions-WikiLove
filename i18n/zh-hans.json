@@ -26,9 +26,9 @@
 			"Kelly Hsueh"
 		]
 	},
-	"wikilove-desc": "添加一个接口用以促进用户在用户讨论页上进行积极情绪的反馈",
+	"wikilove-desc": "添加一个便于用户在用户讨论页进行正向反馈的界面",
 	"wikilove": "维基友爱",
-	"wikilove-enable-preference": "启用维基友爱标签表示对其他用户的感谢",
+	"wikilove-enable-preference": "启用维基友爱标签页以表示对其他用户的感谢",
 	"wikilove-tab-text": "维基友爱",
 	"tooltip-ca-wikilove": "给这个用户留言来表达您的感谢",
 	"wikilove-dialog-title": "维基友爱 - 给其他用户发送留言感谢",
