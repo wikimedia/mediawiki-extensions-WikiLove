@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-wikilove-summary": "ٻئے ورتݨ آلے کوں WikiLove ݙیو۔",
+	"apihelp-wikilove-extended-description": "WikiLove ہک مثبت پیغام ہے جیڑھا پہلے توں مقرر یا مقامی طور تے متعین سانچیاں نال ہک سہولت آلے انٹرفیس راہیں ورتݨ آلے دے تبادلۂ خیال ورقے تے لکھیا ویندے۔ اے عمل متعین وکی متن کوں ہک خاص تبادلۂ خیال ورقے وچ شامل کریندے۔ شماریاتی مقصداں کیتے قسم اتے ٻیا اعداد و شمار درج کیتا ویندے۔",
+	"apihelp-wikilove-param-title": "او ورتݨ آلے دے ورتݨ آلا صفحہ یا ڳالھ مہاڑ صفحے دا مکمل صفحہ ناں جینکوں WikiLove بھیجݨا ہے۔",
+	"apihelp-wikilove-param-text": "نویں حصے وچ جوڑݨ آلا خام وکی متن۔",
+	"apihelp-wikilove-param-message": "ورتݨ آلے دا اصل لکھا پیغام، لاگ کرݨ کیتے۔",
+	"apihelp-wikilove-param-subject": "نویں حصے دا موضوع سرخی۔",
+	"apihelp-wikilove-param-type": "WikiLove دی قسم (شماریات کیتے); اے مینو وچ چنی ڳئی ہک قسم نال میل کھاندی ہے، اتے اختیاری طور تے اوندے بعد ہک ذیلی قسم (مثلاً \"{{int:wikilove-barnstar-original-title}}\" یا \"{{int:wikilove-kittens-header}}\" وچ)۔",
+	"apihelp-wikilove-param-email": "ورتݨ آلے کوں بھیجݨ آلے اختیاری ای میل پیغام دا مواد۔ جے ورتݨ آلے کوں ای میل کائنی بھیجی ونج سڳدی، تاں ہک انتباہ واپس کیتا ویسی۔ WikiLove بہرحال ورتݨ آلے دے تبادلۂ خیال ورقے تے بھیجیا ویسی۔",
+	"apihelp-wikilove-param-tags": "ترمیم تے لاگو کرݨ آلے تبدیلی ٹیگ۔",
+	"apihelp-wikilove-example-1": "\"[[User:Dummy]]\" کوں WikiLove بھیجو",
+	"apiwarn-wikilove-ignoringunregistered": "غیر رجسٹرڈ وصول کنندے لاگ کائنی کیتے ویندے",
+	"apiwarn-wikilove-notlogged": "عمل لاگ کائنی کیتا ڳیا"
+}
